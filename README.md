@@ -1,4 +1,5 @@
 # Machine Failure Alerts
+[Try the live Streamlit demo](https://machine-failure-alerts.streamlit.app/)
 
 A Streamlit demo that uses a Random Forest to flag machine readings
 for maintenance review. Enter air temperature, process temperature,
